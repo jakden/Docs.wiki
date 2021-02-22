@@ -1,12 +1,3 @@
-Welcome to the Docs wiki!
----
-title: "Deploying a Website with Azure App Services and Azure DevOps"
-date: 2020-06-12T07:43:39-04:00
-draft: false
-tags:
-  - DevOps
----
-
  This post provides an introductory example of how Azure App Services and Azure DevOps can be utilized for a website deployment.  This site was deployed using these methods.
 
  Create an Azure account https://azure.microsoft.com/en-us/free/ and login to Azure portal.  You can use an email account you already have or create a free windows live account and transition to your preferred domain later. 
